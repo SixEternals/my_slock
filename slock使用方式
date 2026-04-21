@@ -1,0 +1,1 @@
+npx @slock-ai/daemon@latest --server-url https://api.slock.ai --api-key sk_machine_9698cf0efadf71a4d25d2bffce759b8b8a99acf1c40b3281fed45c2fb72c42a1 # fengTeam

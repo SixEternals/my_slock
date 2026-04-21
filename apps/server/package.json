@@ -1,0 +1,19 @@
+{
+  "name": "@slock-lite/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@slock-lite/shared": "0.1.0",
+    "@fastify/cors": "^11.2.0",
+    "fastify": "^5.8.4"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}

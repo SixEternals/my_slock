@@ -1,0 +1,20 @@
+{
+  "name": "slock-lite",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build --workspace @slock-lite/shared && concurrently -n shared,server,web -c yellow,blue,green \"npm run dev --workspace @slock-lite/shared\" \"npm run dev --workspace @slock-lite/server\" \"npm run dev --workspace @slock-lite/web\"",
+    "build": "npm run build --workspace @slock-lite/shared && npm run build --workspace @slock-lite/server && npm run build --workspace @slock-lite/web",
+    "typecheck": "npm run typecheck --workspace @slock-lite/shared && npm run typecheck --workspace @slock-lite/server && npm run typecheck --workspace @slock-lite/web",
+    "mock-openai": "node scripts/mock-openai.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "concurrently": "^9.2.1",
+    "typescript": "^6.0.2"
+  }
+}
